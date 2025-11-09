@@ -2,8 +2,11 @@ Welcome to the STATStools wiki!
 
 # 说明书
 [导出数据](https://github.com/HuTaoJiaZiAckerman/STATStools/wiki/%E4%BB%8EMySQL%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%87%BA%E6%95%B0%E6%8D%AE)
+[查看parquet文件](https://github.com/HuTaoJiaZiAckerman/STATStools/wiki/%E6%9F%A5%E7%9C%8Bparquet%E6%A0%BC%E5%BC%8F%E6%96%87%E4%BB%B6)
+
 # 关于我
 欢迎访问我的[google scholoar](https://scholar.google.com/citations?user=zfonu1kAAAAJ&hl=en)
-# 联系我
 
-查看STATStools软件说明书。
+# 联系我
+`xueshengcaominghao@163.com` or `caominghao@kiz.mail.ac.cn`
+
