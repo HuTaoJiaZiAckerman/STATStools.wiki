@@ -1,7 +1,7 @@
 Welcome to the STATStools wiki!
 
 # 1 说明书导航
-1.1 [导出数据](https://github.com/HuTaoJiaZiAckerman/STATStools/wiki/%E4%BB%8EMySQL%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%87%BA%E6%95%B0%E6%8D%AE)
+1.1 [导出数据](1.1 从MySQL数据导出数据)
 
 1.2 [查看parquet文件](https://github.com/HuTaoJiaZiAckerman/STATStools/wiki/%E6%9F%A5%E7%9C%8Bparquet%E6%A0%BC%E5%BC%8F%E6%96%87%E4%BB%B6)
 
