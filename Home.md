@@ -10,7 +10,7 @@ Welcome to the STATStools wiki!
 
 1.4 [合并parquet文件](1.4-合并parquet文件)
 
-1.5 [描述性统计](1.5 描述性统计)
+1.5 [描述性统计](1.5-描述性统计)
 
 ## 2. 关于我
 欢迎访问我的[Google Scholar](https://scholar.google.com/citations?user=zfonu1kAAAAJ&hl=en)以及[ORCID](https://orcid.org/0009-0003-2969-0551)。
