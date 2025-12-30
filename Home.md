@@ -6,7 +6,7 @@ Welcome to the STATStools wiki!
     * [导出数据](1.1-从MySQL数据导出数据)
     * [查看parquet文件](1.2-查看parquet格式文件)
     * [合并parquet文件](1.4-合并parquet文件)
-1.2 数据计算
+* 1.2 数据计算
     * [Boxcox转换](1.3-Boxcox转换)
     * [描述性统计](1.5-描述性统计)
     * [Bayes计算方差](1.6-Bayes计算方差)
