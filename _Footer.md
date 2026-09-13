@@ -1,1 +1,1 @@
-STATStools v0.1.1 使用说明书
+完整工具说明请查看 [主仓库 docs 目录](https://github.com/HuTaoJiaZiAckerman/STATStools/tree/main/docs)。
